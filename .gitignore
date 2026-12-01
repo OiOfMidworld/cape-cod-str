@@ -27,3 +27,6 @@ htmlcov/
 .idea/
 cape_cod_str_backup.sql
 cape_cod_str_dashboard.sql
+
+# Pipeline / monthly run logs (contain API keys in request URLs)
+logs/
